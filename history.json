@@ -243,6 +243,25 @@
     "Nova"
    ],
    "notes": "- LumenDraw: new Curve tool for lineart (like ibis Paint's Bezier curve): tap points, drag to adjust, draw with the current brush.\n- LumenDraw works with every app: any app that asks for an image can draw it or pick a drawing (whole, by layers or by frames) in LumenDraw and get it back automatically.\n- Joy-Cons and Pro Controller on the PC: separate, joined, sideways or upright, gyro, 2 players with one Joy-Con each, button remapping.\n- Pulsar and PulsarTV as full-screen PC frontends with keyboard, mouse and controller.\n- Close unnecessary background tasks automatically (choose which ones; Claude included if you allow it).\n- Format external storage (exFAT, NTFS, FAT32; MBR or GPT) from the PC or the phone.\n- Optional: use Polar as the Windows launcher (can be turned off at any time).\n- Unlocked Switch manager: install games and send files from the phone through DBI (MTP)."
+  },
+  {
+   "t": 1795987896386,
+   "v": "2026.11.29-1826",
+   "apps": [
+    "LumenDraw",
+    "LumenBook",
+    "LumenEditor",
+    "LumenCoder",
+    "LumenModel3D",
+    "Roylo Chat",
+    "Roylo Novel",
+    "Pulsar",
+    "PulsarTV",
+    "Elemental Arena",
+    "Quasar",
+    "Nova"
+   ],
+   "notes": "- Polar now speaks 8 languages: English, Portuguese, Spanish, French, German, Italian, Japanese and Chinese (phone and PC). The apps inside Polar will follow, one by one."
   }
  ]
 }
