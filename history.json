@@ -224,6 +224,25 @@
     "Nova"
    ],
    "notes": "- Files: send files from the phone to the PC (pick them in Polar or use Share -> \"Send to the PC (Polar)\" from any app), with progress and a choice of folder.\n- Browse the PC folders from the phone and save PC files on the phone.\n- USB devices plugged into the PC (pen drives, external HDs, phones, cameras) can receive and send files remotely from the phone; eject drives safely.\n- Ask the PC to download a link; new option on the PC to turn phone file access on or off and choose the receive folder."
+  },
+  {
+   "t": 1795985796492,
+   "v": "2026.11.29-1719",
+   "apps": [
+    "LumenDraw",
+    "LumenBook",
+    "LumenEditor",
+    "LumenCoder",
+    "LumenModel3D",
+    "Roylo Chat",
+    "Roylo Novel",
+    "Pulsar",
+    "PulsarTV",
+    "Elemental Arena",
+    "Quasar",
+    "Nova"
+   ],
+   "notes": "- LumenDraw: new Curve tool for lineart (like ibis Paint's Bezier curve): tap points, drag to adjust, draw with the current brush.\n- LumenDraw works with every app: any app that asks for an image can draw it or pick a drawing (whole, by layers or by frames) in LumenDraw and get it back automatically.\n- Joy-Cons and Pro Controller on the PC: separate, joined, sideways or upright, gyro, 2 players with one Joy-Con each, button remapping.\n- Pulsar and PulsarTV as full-screen PC frontends with keyboard, mouse and controller.\n- Close unnecessary background tasks automatically (choose which ones; Claude included if you allow it).\n- Format external storage (exFAT, NTFS, FAT32; MBR or GPT) from the PC or the phone.\n- Optional: use Polar as the Windows launcher (can be turned off at any time).\n- Unlocked Switch manager: install games and send files from the phone through DBI (MTP)."
   }
  ]
 }
