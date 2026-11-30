@@ -281,6 +281,25 @@
     "Nova"
    ],
    "notes": "Every app inside Polar now speaks 8 languages (English, Portuguese, Spanish, French, German, Italian, Japanese and Chinese): LumenDraw, LumenBook, LumenEditor, LumenCoder, LumenModel3D, Pulsar, PulsarTV, Roylo Chat and Roylo Novel follow the language chosen in Polar, and Elemental Arena switches to it when the game has it. Windows notifications are translated too. Roylo: new \"Edit in LumenDraw\" button on existing photos, covers, sprites and backgrounds. This app was made with the help of AI."
+  },
+  {
+   "t": 1796060996936,
+   "v": "2026.11.30-1442",
+   "apps": [
+    "LumenDraw",
+    "LumenBook",
+    "LumenEditor",
+    "LumenCoder",
+    "LumenModel3D",
+    "Roylo Chat",
+    "Roylo Novel",
+    "Pulsar",
+    "PulsarTV",
+    "Elemental Arena",
+    "Quasar",
+    "Nova"
+   ],
+   "notes": "- Games translated: Cosmos, Comet, Nova and Quasar now follow Polar's language (English, Spanish, French, German, Italian, Japanese and Chinese). Elemental Arena now also has German and Italian.\n- RoyloChat and RoyloNovel: new \"Isekai character\" option for your persona in fantasy Books.\n- New PolarNet browser on PC: tabs, Google-style search, saved sites, downloads, an ad blocker you can turn on and off, and a free built-in VPN through the Tor network.\n- PC: \"Shut down the PC\" button when Polar replaces the Windows desktop.\n- New Linux version (Polar-Linux.tar.gz).\n- The project now includes an experimental Nintendo Switch homebrew version.\n\nThis app was made with AI."
   }
  ]
 }
